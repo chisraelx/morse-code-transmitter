@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TACTICAL MORSE // COMS-01</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-tags">
+            <span><span class="led-indicator"></span>SYSTEM ACTIVE</span>
+            <span>SECURE LINE // XM-42</span>
+        </div>
+        <h1>MORSE TRANSMITTER UNIT</h1>
+        <div class="input-group">
+            <input type="text" id="textInput" placeholder="ENTER MESSAGE..." autocomplete="off">
+            <div id="output">_</div>
+        </div>
+        <div class="controls">
+            <div style="font-size: 0.8rem;">STATUS: <span id="statusLabel" style="color:var(--mil-green)">IDLE</span></div>
+            <button id="playBtn" onclick="handleButtonClick()">Transmit</button>
+        </div>
+        <div class="status-footer">
+            <span>MODE: BURST TRANSMIT</span>
+            <span>VOLTS: 12.4V</span>
+            <span>SIGNAL: CLEAR</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
